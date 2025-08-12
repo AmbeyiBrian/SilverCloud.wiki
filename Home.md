@@ -3,7 +3,7 @@
 ## Document Version History
 - **Version**: 1.0
 - **Date**: August 12, 2025
-- **Author**: [Your Name/Company], Software Engineer
+- **Author**: Brian Ambeyi, Software Engineer
 - **Purpose**: This document outlines the functional and non-functional requirements for the SilverCloud Payroll and Labor Management (PLM) System, derived from the provided system summary documents. It serves as a blueprint for development, testing, and validation to ensure alignment with stakeholder expectations.
 
 ## 1. Introduction
